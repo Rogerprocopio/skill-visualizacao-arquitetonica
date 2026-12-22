@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: analisa-dwg-e-aponta-duvidas
+expected_outcome: |
+  Um projeto em pasta própria, com o desenho original intacto em original/, docs/ANALISE.md preenchido e projeto/casa.json que passa em valida.py e em sobrepoe.py. Os dados do carimbo não aparecem em casa.json nem nos textos. A resposta lista as dúvidas e divergências e não afirma ter gerado imagens de IA nem narração.
+context:
+  scaffold_script: place-files.sh

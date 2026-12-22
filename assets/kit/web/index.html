@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+<title>{{titulo}}</title>
+<meta name="description" content="{{meta}}" />
+<meta name="theme-color" content="#111214" />
+<meta property="og:title" content="{{nome}} — {{sobre}}" />
+<meta property="og:description" content="Caminhe pelos ambientes, mude o horário do dia e explore cada detalhe." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="{{url}}/capa.jpg" />
+<link rel="icon" href="/icone.svg" type="image/svg+xml" />
+<link rel="preload" as="image" href="/capa.jpg" />
+</head>
+<body>
+<canvas id="tela" aria-label="Modelo 3D interativo do imóvel" tabindex="0"></canvas>
+<div id="ui"></div>
+<div id="abertura">
+  <div class="capa"></div>
+  <div class="ab-texto">
+    <p class="sobre">{{sobre}}</p>
+    <h1>{{nome}}</h1>
+    <p class="ab-sub">{{resumo}}</p>
+    <div class="ab-acoes"><button id="entrar" class="bt-pri" disabled><span id="carga-txt">Preparando a visita…</span><i id="carga-barra"></i></button><button id="entrar-tour" class="bt-sec" hidden>Assistir ao tour narrado</button></div>
+    <p id="carga-erro" role="alert" hidden></p>
+  </div>
+</div>
+<noscript>Esta visita 3D precisa de JavaScript habilitado.</noscript>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

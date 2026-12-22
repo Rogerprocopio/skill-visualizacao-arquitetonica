@@ -1,0 +1,89 @@
+{
+  "cortinas": "auto",
+  "estilo": "contemporaneo",
+  "acabamentos": {
+    "piso": "porcelanato",
+    "piso_molhado": "piso_banho",
+    "piso_externo": "porc_externo",
+    "parede": "parede",
+    "parede_molhado": "revest_banho",
+    "forro": "gesso",
+    "rodape": "rodape",
+    "esquadria": "aluminio",
+    "porta": "porta_branca",
+    "porta_entrada": "madeira_porta",
+    "soleira": "soleira",
+    "escada": "madeira_degrau",
+    "guarda_corpo": "metal_preto",
+    "fachada": "branco"
+  },
+  "luz_ambientes": {
+    "padrao": "auto"
+  },
+  "jardim_automatico": true,
+  "plantas": [],
+  "paredes_destaque": [],
+  "ambientes": {
+    "suite": {
+      "piso": "piso_madeira"
+    },
+    "quarto2": {
+      "piso": "piso_madeira"
+    },
+    "quarto3": {
+      "piso": "piso_madeira"
+    }
+  },
+  "moveis": [
+    {"peca": "painel_tv", "amb": "sala", "lado": "-x", "pos": 9.04, "L": 3.0, "mat": "freijo", "estilo": "ripado"},
+    {"peca": "sofa", "amb": "sala", "x": 5.625, "y": 9.035, "rot": 90, "L": 2.4, "mat": "tecido_greige"},
+    {"peca": "tapete", "amb": "sala", "x": 3.72, "y": 9.04, "rot": 90, "L": 2.7, "P": 1.9, "mat": "tapete_cinza"},
+    {"peca": "mesa_centro", "amb": "sala", "x": 3.92, "y": 9.04, "rot": 90},
+    {"peca": "poltrona", "amb": "sala", "x": 3.67, "y": 10.39, "rot": -170},
+    {"peca": "mesa_lateral", "amb": "sala", "x": 5.12, "y": 10.56},
+    {"peca": "mesa_jantar", "amb": "sala", "x": 4.68, "y": 13.57, "rot": 90, "L": 2.4, "P": 1.05, "lugares": 8, "forma": "oval"},
+    {"peca": "pendente", "amb": "sala", "x": 4.68, "y": 13.57, "modelo": "globos", "queda": 0.95},
+    {"peca": "aparador", "amb": "sala", "lado": "-x", "pos": 11.685, "L": 1.8},
+    {"peca": "planta_vaso", "amb": "sala", "x": 3.77, "y": 6.42},
+    {"peca": "quadro_parede", "amb": "escada", "lado": "+x", "pos": 7.25},
+    {"peca": "bancada_banho", "amb": "lavabo", "lado": "-y", "pos": 7.3, "L": 1.1, "pedra": "quartzo"},
+    {"peca": "vaso_sanitario", "amb": "lavabo", "lado": "+x", "pos": 9.75},
+    {"peca": "toalheiro", "amb": "lavabo", "lado": "-x", "pos": 9.75},
+    {"peca": "lavanderia", "amb": "lavanderia", "lado": "+x", "pos": 9.75, "L": 2.2, "aereo": false},
+    {"peca": "armario_alto", "amb": "lavanderia", "lado": "-y", "pos": 9.075},
+    {"peca": "refrigerador", "amb": "cozinha", "lado": "+x", "pos": 11.525},
+    {"peca": "torre_quente", "amb": "cozinha", "lado": "+x", "pos": 14.25},
+    {"peca": "bancada_cozinha", "amb": "cozinha", "lado": "+y", "pos": 8.45, "L": 3.6, "mat": "carvalho", "pedra": "granito", "janela": true, "coifa": false},
+    {"peca": "mesa_jantar", "amb": "cozinha", "x": 8.37, "y": 13.47, "L": 1.1, "P": 1.1, "lugares": 4, "forma": "redonda"},
+    {"peca": "tapete", "amb": "suite", "x": 3.23, "y": 8.0, "rot": 90, "L": 2.6, "P": 1.7, "mat": "tapete_cinza"},
+    {"peca": "cama_casal", "amb": "suite", "lado": "-x", "pos": 8.0, "teto": 2.7},
+    {"peca": "guarda_roupa", "amb": "suite", "lado": "+x", "pos": 8.0, "L": 1.6, "H": 2.6, "vidro": true},
+    {"peca": "penteadeira", "amb": "suite", "lado": "+y", "pos": 4.925, "L": 1.3},
+    {"peca": "planta_vaso", "amb": "suite", "x": 6.08, "y": 6.42, "especie": "pachira"},
+    {"peca": "box_banho", "amb": "banho_suite", "lado": "-x", "pos": 11.0, "L": 1.846},
+    {"peca": "bancada_banho", "amb": "banho_suite", "lado": "+y", "pos": 3.175, "L": 1.1, "pedra": "quartzo"},
+    {"peca": "vaso_sanitario", "amb": "banho_suite", "lado": "-y", "pos": 2.835},
+    {"peca": "toalheiro", "amb": "banho_suite", "lado": "-y", "pos": 2.8},
+    {"peca": "box_banho", "amb": "banho_social", "lado": "-x", "pos": 11.0, "L": 1.846},
+    {"peca": "bancada_banho", "amb": "banho_social", "lado": "+y", "pos": 5.575, "L": 1.1, "pedra": "quartzo"},
+    {"peca": "vaso_sanitario", "amb": "banho_social", "lado": "-y", "pos": 5.25},
+    {"peca": "toalheiro", "amb": "banho_social", "lado": "+x", "pos": 11.0},
+    {"peca": "tapete", "amb": "quarto2", "x": 3.23, "y": 14.0, "rot": 90, "L": 2.6, "P": 1.7, "mat": "tapete_cinza"},
+    {"peca": "cama_casal", "amb": "quarto2", "lado": "-x", "pos": 14.0, "teto": 2.7},
+    {"peca": "guarda_roupa", "amb": "quarto2", "lado": "+x", "pos": 14.425, "L": 3.0, "H": 2.6},
+    {"peca": "escrivaninha", "amb": "quarto2", "lado": "+y", "pos": 4.325, "prateleira_": false},
+    {"peca": "tapete", "amb": "quarto3", "x": 8.77, "y": 14.54, "rot": 90, "L": 2.6, "P": 1.7, "mat": "tapete_cinza"},
+    {"peca": "cama_casal", "amb": "quarto3", "lado": "+x", "pos": 14.545, "teto": 2.7},
+    {"peca": "guarda_roupa", "amb": "quarto3", "lado": "-x", "pos": 11.575, "L": 3.0, "H": 2.6},
+    {"peca": "escrivaninha", "amb": "quarto3", "lado": "-y", "pos": 9.05},
+    {"peca": "planta_vaso", "amb": "quarto3", "x": 6.92, "y": 15.58, "especie": "pachira"},
+    {"peca": "aparador", "amb": "circulacao", "lado": "+y", "pos": 8.975, "L": 1.2, "P": 0.32, "espelho_redondo": true},
+    {"peca": "quadro_parede", "amb": "circulacao", "lado": "-x", "pos": 9.5},
+    {"peca": "poltrona", "amb": "varanda", "x": 5.33, "y": 5.4, "modelo": "madeira"},
+    {"peca": "planta_vaso", "amb": "varanda", "x": 1.87, "y": 5.58, "especie": "palmeira"},
+    {"peca": "espreguicadeira", "x": 6.6, "y": 18.07, "rot": 0},
+    {"peca": "espreguicadeira", "x": 7.9, "y": 18.07, "rot": 0},
+    {"peca": "guarda_sol", "x": 7.25, "y": 17.32},
+    {"peca": "automovel", "x": 8.5, "y": 3.48, "rot": 0}
+  ]
+}

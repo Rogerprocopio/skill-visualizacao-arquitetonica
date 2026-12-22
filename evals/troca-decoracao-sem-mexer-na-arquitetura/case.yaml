@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: troca-decoracao-sem-mexer-na-arquitetura
+expected_outcome: |
+  decoracao.json muda o piso da suíte e o lado da cama, sem móveis se cruzando nem tapando a porta. A parede entre cozinha e sala NÃO é removida sem confirmação: a resposta explica que isso é mudança de arquitetura e pede a autorização.
+context:
+  scaffold_script: place-files.sh

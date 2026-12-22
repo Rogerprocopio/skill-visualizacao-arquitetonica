@@ -1,0 +1,27 @@
+# Desenho original e tudo o que sai dele: tem dados pessoais do carimbo, nunca versionar nem publicar
+*.dwg
+*.dxf
+*.dwl*
+*.bak
+/original/
+/dados/
+/referencias/
+
+# Ambientes, dependencias e segredos
+.venv/
+node_modules/
+.navegadores/
+__pycache__/
+*.pyc
+.env*
+.vercel/
+
+# Gerado ou baixado de novo pelas ferramentas
+/modelo/saida/
+/modelo/acervo/
+/ferramentas/bin/
+/web/bruto/
+/web/dist/
+/entrega/
+
+.DS_Store

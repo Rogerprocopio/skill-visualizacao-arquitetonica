@@ -1,0 +1,105 @@
+{
+  "nome": "Casa Exemplo",
+  "tipo": "casa",
+  "norte": 100,
+  "hemisferio": "sul",
+  "lote": [[0,0],[12,0],[12,26],[0,26]],
+  "terreno": {"pontos": [[0,0,-0.45],[12,0,-0.35],[12,26,0.0],[0,26,-0.05]], "mat": "grama"},
+  "laje_cobertura": 0.12,
+  "pavimentos": [
+    {"id": "terreo", "nome": "Térreo", "piso": 0.0, "pe": 2.8},
+    {"id": "superior", "nome": "Superior", "piso": 3.0, "pe": 2.7}
+  ],
+  "paredes": [
+    {"pav": "terreo", "eixo": [1.6,7.5,3.4,6.0], "esp": 0.15},
+    {"pav": "terreo", "eixo": [3.4,6.0,10.4,6.0], "esp": 0.15},
+    {"pav": "terreo", "eixo": [10.4,6.0,10.4,16.0], "esp": 0.15},
+    {"pav": "terreo", "eixo": [1.6,16.0,10.4,16.0], "esp": 0.15},
+    {"pav": "terreo", "eixo": [1.6,7.5,1.6,16.0], "esp": 0.15},
+    {"pav": "terreo", "eixo": [6.5,8.5,6.5,16.0], "esp": 0.15},
+    {"pav": "terreo", "eixo": [6.5,8.5,10.4,8.5], "esp": 0.15},
+    {"pav": "terreo", "eixo": [6.5,11.0,10.4,11.0], "esp": 0.15},
+    {"pav": "terreo", "eixo": [8.1,8.5,8.1,11.0], "esp": 0.15},
+    {"pav": "superior", "eixo": [1.6,6.0,10.4,6.0], "esp": 0.15},
+    {"pav": "superior", "eixo": [10.4,6.0,10.4,16.0], "esp": 0.15},
+    {"pav": "superior", "eixo": [1.6,16.0,10.4,16.0], "esp": 0.15},
+    {"pav": "superior", "eixo": [1.6,6.0,1.6,16.0], "esp": 0.15},
+    {"pav": "superior", "eixo": [6.5,6.0,6.5,16.0], "esp": 0.15},
+    {"pav": "superior", "eixo": [1.6,10.0,6.5,10.0], "esp": 0.15},
+    {"pav": "superior", "eixo": [1.6,12.0,6.5,12.0], "esp": 0.15},
+    {"pav": "superior", "eixo": [4.0,10.0,4.0,12.0], "esp": 0.15},
+    {"pav": "superior", "eixo": [7.7,10.0,10.4,10.0], "esp": 0.15},
+    {"pav": "superior", "eixo": [7.7,10.0,7.7,13.0], "esp": 0.15},
+    {"pav": "superior", "eixo": [6.5,13.0,7.7,13.0], "esp": 0.15}
+  ],
+  "divisas": [
+    {"pav": "terreo", "de": [6.5,6.0], "ate": [6.5,8.5]}
+  ],
+  "vazios": [
+    {"pav": "superior", "ret": [7.4,6.075,10.325,8.45]}
+  ],
+  "ambientes": [
+    {"id": "sala", "nome": "Sala de estar e jantar", "pav": "terreo", "ponto": [4,12], "tipo": "sala", "area_projeto": 45.68},
+    {"id": "escada", "nome": "Escada", "pav": "terreo", "ponto": [8.5,7.2], "escada": true, "tipo": "escada", "area_projeto": 9.0, "duplo": true},
+    {"id": "lavabo", "nome": "Lavabo", "pav": "terreo", "ponto": [7.3,9.7], "molhado": true, "tipo": "lavabo", "area_projeto": 3.4},
+    {"id": "lavanderia", "nome": "Área de serviço", "pav": "terreo", "ponto": [9.2,9.7], "molhado": true, "tipo": "servico", "area_projeto": 5.05},
+    {"id": "cozinha", "nome": "Cozinha", "pav": "terreo", "ponto": [8.5,13.5], "tipo": "cozinha", "area_projeto": 18.19},
+    {"id": "suite", "nome": "Suíte principal", "pav": "superior", "ponto": [4,8], "tipo": "suite", "area_projeto": 18.29},
+    {"id": "banho_suite", "nome": "Banheiro da suíte", "pav": "superior", "ponto": [2.8,11], "molhado": true, "tipo": "banheiro", "area_projeto": 4.16},
+    {"id": "banho_social", "nome": "Banheiro social", "pav": "superior", "ponto": [5.2,11], "molhado": true, "tipo": "banheiro", "area_projeto": 4.35},
+    {"id": "quarto2", "nome": "Quarto 2", "pav": "superior", "ponto": [4,14], "tipo": "quarto", "area_projeto": 18.29},
+    {"id": "quarto3", "nome": "Quarto 3", "pav": "superior", "ponto": [9,14], "tipo": "quarto"},
+    {"id": "circulacao", "nome": "Circulação", "pav": "superior", "ponto": [7.1,11], "tipo": "circulacao"},
+    {"id": "varanda", "nome": "Varanda da suíte", "pav": "superior", "ret": [1.525,4.8,6.575,5.925], "externo": true, "coberto": false, "cota": -0.03, "tipo": "varanda"}
+  ],
+  "vaos": [
+    {"id": "J01", "pav": "terreo", "tipo": "janela", "em": [2.5,6.75], "larg": 1.4, "alt": 1.5, "peitoril": 0.7},
+    {"id": "P01", "pav": "terreo", "tipo": "porta", "em": [5.6,6.0], "larg": 1.0, "alt": 2.3, "entrada": true},
+    {"id": "P02", "pav": "terreo", "tipo": "correr", "em": [4.0,16.0], "larg": 3.6, "alt": 2.4},
+    {"id": "V01", "pav": "terreo", "tipo": "vao", "em": [6.5,13.6], "larg": 2.4, "alt": 2.4},
+    {"id": "J02", "pav": "terreo", "tipo": "janela", "em": [10.4,13.0], "larg": 2.0, "alt": 1.1, "peitoril": 1.1},
+    {"id": "J03", "pav": "terreo", "tipo": "janela", "em": [8.5,16.0], "larg": 1.6, "alt": 1.1, "peitoril": 1.1},
+    {"id": "P03", "pav": "terreo", "tipo": "porta", "em": [6.5,10.4], "larg": 0.7, "alt": 2.1},
+    {"id": "P04", "pav": "terreo", "tipo": "porta", "em": [8.7,11.0], "larg": 0.8, "alt": 2.1},
+    {"id": "J04", "pav": "terreo", "tipo": "basculante", "em": [10.4,9.75], "larg": 1.2, "alt": 0.6, "peitoril": 1.6},
+    {"id": "J05", "pav": "terreo", "tipo": "fixo", "em": [10.4,7.25], "larg": 0.8, "alt": 1.2, "peitoril": 1.4},
+    {"id": "J06", "pav": "superior", "tipo": "fixo", "em": [10.4,7.25], "larg": 0.8, "alt": 1.6, "peitoril": 0.7},
+    {"id": "P05", "pav": "superior", "tipo": "correr", "em": [3.6,6.0], "larg": 2.4, "alt": 2.2},
+    {"id": "P06", "pav": "superior", "tipo": "porta", "em": [6.5,9.4], "larg": 0.8, "alt": 2.1},
+    {"id": "P07", "pav": "superior", "tipo": "porta", "em": [3.5,10.0], "larg": 0.7, "alt": 2.1},
+    {"id": "P08", "pav": "superior", "tipo": "porta", "em": [6.5,10.55], "larg": 0.7, "alt": 2.1},
+    {"id": "P09", "pav": "superior", "tipo": "porta", "em": [6.5,12.5], "larg": 0.8, "alt": 2.1},
+    {"id": "P10", "pav": "superior", "tipo": "porta", "em": [7.1,13.0], "larg": 0.8, "alt": 2.1},
+    {"id": "J07", "pav": "superior", "tipo": "basculante", "em": [1.6,11.0], "larg": 0.8, "alt": 0.6, "peitoril": 1.5},
+    {"id": "J08", "pav": "superior", "tipo": "janela", "em": [4.0,16.0], "larg": 2.0, "alt": 1.2, "peitoril": 1.0},
+    {"id": "J09", "pav": "superior", "tipo": "janela", "em": [8.8,16.0], "larg": 2.0, "alt": 1.2, "peitoril": 1.0},
+    {"id": "J10", "pav": "superior", "tipo": "janela", "em": [10.4,9.25], "larg": 1.0, "alt": 1.2, "peitoril": 1.0}
+  ],
+  "escadas": [
+    {"id": "escada", "de": "terreo", "para": "superior", "larg": 1.1,
+     "lances": [
+       {"de": [7.18,7.86], "ate": [9.34,7.86], "espelhos": 9, "guarda_lados": ["dir"]},
+       {"de": [9.29,6.66], "ate": [7.4,6.66], "espelhos": 8, "guarda_lados": ["dir"]}
+     ],
+     "patamares": [{"ret": [9.34,6.075,10.325,8.425]}]}
+  ],
+  "guardas": [
+    {"pav": "superior", "pts": [[7.42,7.25],[7.42,8.45],[10.325,8.45]], "tipo": "vidro"},
+    {"pav": "superior", "pts": [[1.57,5.9],[1.57,4.85],[6.53,4.85],[6.53,5.9]], "tipo": "vidro", "base": -0.03}
+  ],
+  "coberturas": [
+    {"tipo": "quatro_aguas", "ret": [1.0,5.4,11.0,16.6], "inclinacao": 30, "mat": "telha_ceramica"}
+  ],
+  "externos": [
+    {"tipo": "piscina", "ret": [2.5,19.6,8.5,22.4], "z": -0.1, "prof": 1.4, "prainha": {"ret": [2.5,19.6,4.0,22.4], "prof": 0.3}},
+    {"tipo": "deck", "ret": [1.55,16.0,10.45,18.4], "z": -0.03},
+    {"tipo": "piso", "ret": [1.55,18.4,10.45,23.6], "z": -0.1},
+    {"tipo": "piso", "ret": [10.45,5.0,11.85,18.4], "z": -0.1},
+    {"tipo": "rampa", "ret": [6.8,0.15,10.2,5.95], "pontos": [[6.8,0,-0.36],[10.2,0,-0.36],[6.8,5.95,-0.1],[10.2,5.95,-0.1]]},
+    {"tipo": "piso", "ret": [4.9,0.15,6.3,5.95], "pontos": [[4.9,0,-0.36],[6.3,0,-0.36],[4.9,5.95,-0.03],[6.3,5.95,-0.03]]},
+    {"tipo": "muro", "frente": true, "pts": [[0.075,0.075],[11.925,0.075]], "alt": 2.2,
+     "vaos": [{"em": [8.5,0.075], "larg": 3.2, "alt": 2.1, "tipo": "carro"}, {"em": [5.6,0.075], "larg": 1.1, "alt": 2.1, "tipo": "social"}]},
+    {"tipo": "muro", "pts": [[0.075,0.075],[0.075,25.925],[11.925,25.925],[11.925,0.075]], "alt": 2.3}
+  ],
+  "entorno": {"tipo": "urbano"}
+}

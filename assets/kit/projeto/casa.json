@@ -1,0 +1,17 @@
+{
+  "nome": "",
+  "tipo": "casa",
+  "norte": 90,
+  "lote": [],
+  "pavimentos": [],
+  "paredes": [],
+  "divisas": [],
+  "vazios": [],
+  "ambientes": [],
+  "vaos": [],
+  "escadas": [],
+  "guardas": [],
+  "coberturas": [],
+  "externos": [],
+  "divergencias": []
+}

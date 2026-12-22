@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env*
+node_modules/
+.venv/
+# desenhos de clientes têm dados pessoais: nunca versionar
+*.dwg
+*.dxf
+!evals/*/files/planta-casa.dxf

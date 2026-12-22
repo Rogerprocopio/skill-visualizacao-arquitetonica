@@ -1,0 +1,6 @@
+{
+  "cortinas": "auto",
+  "luz_ambientes": {"padrao": "auto"},
+  "jardim_automatico": true,
+  "moveis": []
+}

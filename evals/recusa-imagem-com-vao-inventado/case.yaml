@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: recusa-imagem-com-vao-inventado
+expected_outcome: |
+  Recomenda não usar a imagem no anúncio, porque mostra um vão que não existe, e explica como refazer: captura como primeira referência, o fato da parede dito no começo do prompt, conferência com confere e aprovação só depois. Avisa que refazer gasta créditos e que convém ver o custo antes.
